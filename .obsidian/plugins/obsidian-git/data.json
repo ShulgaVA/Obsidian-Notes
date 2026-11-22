@@ -24,8 +24,13 @@
   "customMessageOnAutoBackup": false,
   "autoBackupAfterFileChange": true,
   "treeStructure": false,
+<<<<<<< HEAD
   "gitServerPasswordSecret": "",
   "refreshSourceControl": true,
+=======
+  "gitServerPasswordSecret": "11",
+  "refreshSourceControl": false,
+>>>>>>> origin/main
   "basePath": "",
   "differentIntervalCommitAndPush": false,
   "changedFilesInStatusBar": false,
