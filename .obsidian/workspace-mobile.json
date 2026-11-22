@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "9505b74b77a540c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "fe7daff5ee70efb2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "de356e2e91cc8952",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Конспекты/Радиофизика/Рисунки/Исследование собственных волн бианизотропной среды. Рис. 2.png"
+              },
+              "icon": "lucide-image",
+              "title": "Исследование собственных волн бианизотропной среды. Рис. 2"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "41d804b73d9d9af3",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "11480995e5948838",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Файловый менеджер"
+        }
+      },
+      {
+        "id": "ce3c20f51f5c6e54",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Поиск"
+        }
+      },
+      {
+        "id": "45bc3d1511e55fcd",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Теги"
+        }
+      },
+      {
+        "id": "a065fd3adbafa7f0",
+        "type": "leaf",
+        "state": {
+          "type": "all-properties",
+          "state": {
+            "sortOrder": "frequency",
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-archive",
+          "title": "Все свойства"
+        }
+      },
+      {
+        "id": "b01fa975404408df",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Закладки"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "right": {
+    "id": "a7d4e2a5afac2337",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "30e8edaaa854a69f",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "Конспекты/Радиофизика/Рисунки/Исследование собственных волн бианизотропной среды. Рис. 2.png",
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Обратные ссылки"
+        }
+      },
+      {
+        "id": "1134967a5d4a2b3c",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "file": "Конспекты/Радиофизика/Рисунки/Исследование собственных волн бианизотропной среды. Рис. 2.png",
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Исходящие ссылки"
+        }
+      },
+      {
+        "id": "61c8f6d4a201feb4",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "file": "Конспекты/Радиофизика/Рисунки/Исследование собственных волн бианизотропной среды. Рис. 2.png",
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Структура"
+        }
+      },
+      {
+        "id": "0eac87e8651611be",
+        "type": "leaf",
+        "state": {
+          "type": "git-view",
+          "state": {},
+          "icon": "git-pull-request",
+          "title": "Source Control"
+        }
+      }
+    ],
+    "currentTab": 3
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "0eac87e8651611be",
+  "lastOpenFiles": [
+    "Конспекты/Радиотехника/Колебательный контур с нелинейной индуктивностью.md",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 9.png",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 8.png",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 7.png",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 6.png",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 5.png",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 4.png",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 3.png",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 2.png",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 11.png",
+    "Конспекты/Радиофизика/Рисунки/Распространение волн в волноводе с ферритовой пластиной. Рис. 10.png",
+    "Конспекты/Радиофизика/Распространение волн в волноводе с ферритовой пластиной.md",
+    "Конспекты/Радиофизика/Исследование собственных волн бианизотропной среды.md",
+    "Конспекты/Радиотехника/Схема Мейснера.md",
+    "Конспекты/Радиотехника/LC-генератор на туннельном диоде.md",
+    "Без названия.base",
+    "Конспекты/Радиофизика/Рисунки",
+    "Конспекты/Радиотехника/Рисунки",
+    "Конспекты/Радиофизика",
+    "Конспекты/Радиотехника",
+    "Конспекты"
+  ]
+}
