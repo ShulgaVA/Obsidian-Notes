@@ -1,5 +1,17 @@
-.obsidian/workspace.json 
-.obsidian/plugins/obsidian-git/data.json
+# Obsidian settings, plugins, themes and workspaces on each device
+.obsidian/
+.obsidian-*/
+.obsidian_*/
+.obsidian.*/
 .trash/
+.smart-env/
+.smart-connections/
+
+# Files created by Windows, macOS, Android and Office
 Thumbs.db
+[Dd]esktop.ini
 .DS_Store
+._*
+.Trashes/
+.thumbnails/
+~$*
